@@ -10,4 +10,4 @@
   + đối với giải pháp này ta sẽ tận dụng sức mạnh của mô hình ngôn ngữ lớn (llms) có thể hiểu đơn giản khi 1 tấm ảnh đưa vào model nó sẽ đi qua
     1 clipvit để extract ra các đặc trưng , các đặc trưng này sẽ đi qua 1 projection để mô hình có thể hiểu được nhiều thứ từ đặc trưng của tấm ảnh
     như màu sắc, không gian , ... , sau đó dựa vào lượng kiến thức mà llms đã học được từ rất nhiều văn bản nó sẽ kết hợp cùng đặc trưng vừa xử lí để đưa ra
-    câu trả lời 1 cách phù hợp nhất. 
+    câu trả lời 1 cách phù hợp nhất. (bổ sung ở đây vì là mô hình clip đã được train qua rất nhiều dữ liệu, nên phần encode image, encode vector của nó sẽ có những độ khớp cao nếu phần text và phần image có độ liên quan tới nhau)
